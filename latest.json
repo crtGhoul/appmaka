@@ -1,15 +1,15 @@
 {
-  "version": "0.18.28",
-  "notes": "AppMaka 0.18.28 — the launcher search bar now works like a browser address bar. Type a site address and it opens the site directly instead of a Google results page. Plain words still search as before.",
-  "pub_date": "2026-11-18T01:59:53Z",
+  "version": "0.18.32",
+  "notes": "Per-app downloads switch: turn on 'Allow downloads from this site' in an app's settings and downloads from that site go through; off by default, drive-bys and blob executables stay blocked. Also: split-pane download fix, idle-timing fix, visible blocked-download entries, Workspaces removed, Parakeet Ultra dictation, global idle-sleep, Quick Switcher upgrades.",
+  "pub_date": "2026-11-29T03:17:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQm9Cenc1enJVL2VyWHlVRTdyeGh0RGcvNXV4RnVWVTdUVHU5ZzBYcTJEZm4ySy9PcVRFVE9TdXUwSXgzd21LNkl1Yk5xRFNRdFJVQXRPL3Vub25RNERHN2lSTW03OXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTY3MTgxCWZpbGU6QXBwTWFrYV8wLjE4LjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjI4Clp5MWg0SExtZHloekJRRG1rb0xvbHlueUlTRzA3VkpySG0zaDIvb0Z5a05sV0pRUEdRV0MyVGhkLzJZT3BRcTg3WlltNlNxTzNWL1ZhUFlndDBDa0F3PT0K",
-      "url": "https://codeberg.org/crtGhoul/appmaka/releases/download/v0.18.28/AppMaka_0.18.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQm9Cenc1enJVL1ZIVkkwSUYxa2ltS2FFNlVzSTVuL0lxNEZTWEpzeG5mTW1pT05VN2ZRMU1hWER3czl3YWtUUzZBVU9obXB6TTBoUENvbTZZRVBrb3BpNmd2ckRzZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTMyNDg3CWZpbGU6QXBwTWFrYV8wLjE4LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjMyCnBBZzV3RnJMOTZybmNuREVsQjlvaHZVRk5tREc4QjdYTFJUMEZ3cHl6Ykt4NXAxSmh3MmRBMHdrTXlFRGs5VkJaWC9ic3lpcnNkWFBoZkpSVmtoU0JRPT0K",
+      "url": "https://codeberg.org/crtGhoul/appmaka/releases/download/v0.18.32/AppMaka_0.18.32_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQm9Cenc1enJVL2JRMUVBUkpRVmNsTUR5a0tya0FTaHg4TmpjY0VkVlo2RHcvSHFKajZtQVdkcTAzR3JPNjlSTytuU2J6MW9pbUs2aEVyTTlka2JLL3BRRUdIQ2p2a0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTY2ODg5CWZpbGU6QXBwTWFrYV8wLjE4LjI4X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xOC4yOAo4MWRIZ3Fka29aVFdGc24zenp2MitxU2xJYW11bCtuZzNJYlJkVDkzVmxBcDEvNWl5a2NTZHJQakRQODVvRXprL04rcnB5ektqdVgrZHF1U3pDYWlEZz09Cg==",
-      "url": "https://codeberg.org/crtGhoul/appmaka/releases/download/v0.18.28/AppMaka_0.18.28_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQm9Cenc1enJVL2NrNFZvOGZnNHE5MkxYREZmSW1xRk9GR2FKTVJkdktrMGsvTlVlWE11UkV4ditYeGp2NnpvZk1sVVN0R1pqYkhZSURHcjFDKzl4YmJzTWpNN0tIWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMDgzCWZpbGU6QXBwTWFrYV8wLjE4LjMyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xOC4zMgpoNk1BVVlJTHFTekN4cU45MmYvTDZjcVQzbXhWbE9hOExiRVRzbWVlakFuZ0N1Nnp2OENnUDdHclhkK3ZydnpoN0I0Q3NJMGdmM2s0dEhaKzRXem1CQT09Cg==",
+      "url": "https://codeberg.org/crtGhoul/appmaka/releases/download/v0.18.32/AppMaka_0.18.32_amd64.AppImage"
     }
   }
 }
